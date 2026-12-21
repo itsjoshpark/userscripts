@@ -1,0 +1,17 @@
+/* ==UserStyle==
+@name        Teams
+@version     1
+@match       *://teams.cloud.microsoft/*
+@author      itsjoshpark
+@downloadURL https://github.com/itsjoshpark/userscripts/raw/main/src/Teams.css
+@updateURL   https://github.com/itsjoshpark/userscripts/raw/main/src/Teams.css
+==/UserStyle== */
+
+/* Sidebar */
+
+div[data-tid="app-layout-area--nav"] div[aria-label="OneDrive"],
+div[data-tid="app-layout-area--nav"] div[aria-label="Planner"],
+div[data-tid="app-layout-area--nav"] div[aria-label="View more apps"],
+div[data-tid="app-layout-area--nav"] div[aria-label="Apps"] {
+  display: none;
+}

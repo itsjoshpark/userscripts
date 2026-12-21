@@ -1,0 +1,54 @@
+/* ==UserStyle==
+@name        DevOps
+@version     1
+@match       *://dev.azure.com/whqmeps/*
+@author      itsjoshpark
+@downloadURL https://github.com/itsjoshpark/userscripts/raw/main/src/DevOps.css
+@updateURL   https://github.com/itsjoshpark/userscripts/raw/main/src/DevOps.css
+==/UserStyle== */
+
+/* Header section */
+
+.project-header div[aria-label="My Work"],
+.project-header div[aria-label="Marketplace"],
+.project-header div[aria-label="Help"] {
+  display: none !important;
+}
+
+/* Navigation sidebar */
+
+/* Overview section */
+#__bolt-ms-vss-web-home-hub-group-container {
+  display: none !important;
+}
+
+/* Boards section items */
+#__bolt-ms-vss-work-web-delivery-plans-hub-link,
+#__bolt-ms-vss-analytics-analytics-views-hub-link,
+#__bolt-ms-vss-plans-vss-plans-hub-link,
+#__bolt-ms-devlabs-workitem-feature-timeline-extension-workitem-portfolio-planning-link {
+  display: none !important;
+}
+
+/* Repos section items */
+#__bolt-ms-vss-code-web-pushes-hub-link,
+#__bolt-ms-vss-code-web-tags-hub-link,
+#__bolt-sierpinski-blitz-allpulls-extension-BlitzActivePulls-link,
+#__bolt-ms-vss-advsec-alerts-hub-link,
+#__bolt-karlingen-active-pull-requests-active-pull-requests-link {
+  display: none !important;
+}
+
+/* Pipelines section items */
+#__bolt-ms-vss-environments-web-environments-hub-link,
+#__bolt-ms-vss-releaseManagement-web-hub-explorer-2-link,
+#__bolt-ms-vss-distributed-task-hub-library-link,
+#__bolt-ms-vss-distributed-task-hub-task-groups-link,
+#__bolt-ms-vss-releaseManagement-web-hub-machinegroup-link {
+  display: none !important;
+}
+
+/* Artifacts section */
+#__bolt-ms-azure-artifacts-hub-group-link {
+  display: none !important;
+}
